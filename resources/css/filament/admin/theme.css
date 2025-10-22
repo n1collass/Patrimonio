@@ -1,0 +1,13 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@media print {
+  
+  nav, .fi-sidebar, .fi-topbar, .some-filter-bar, .fi-global-search { display: none !important; }
+ 
+  .fi-main { width: 100% !important; margin: 0; padding: 0; display: block !important; }
+  table { page-break-inside: auto; }
+  tr { page-break-inside: avoid; page-break-after: auto; }
+}
+
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
